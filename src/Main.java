@@ -5,6 +5,7 @@ public class Main {
         // CREATE
         crud.crear(new Usuario(1, "Juan", "juan@mail.com"));
         crud.crear(new Usuario(2, "Ana", "ana@mail.com"));
+        crud.crear(new Usuario(3, "Luis", "luis@mail.com"));
 
         // READ
         System.out.println("Lista:");
@@ -18,7 +19,7 @@ public class Main {
         System.out.println(crud.obtener(1));
 
         // DELETE
-        crud.eliminar(2);
+        crud.eliminar(3);
 
         System.out.println("Lista final:");
 
