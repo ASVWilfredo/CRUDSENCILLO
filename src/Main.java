@@ -21,6 +21,7 @@ public class Main {
         crud.eliminar(2);
 
         System.out.println("Lista final:");
+
         crud.listar().forEach(System.out::println);
     }
 }
